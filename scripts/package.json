@@ -16,7 +16,7 @@
     "exceljs": "^4.4.0",
     "fast-xml-parser": "^5.8.0",
     "h3-js": "^4.2.1",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "resend": "^4",
     "sax": "^1.6.0",
     "telegram": "^2.22.2",
